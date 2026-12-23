@@ -1,0 +1,1 @@
+import ProductCard from './ProductCard.jsx';export default function ProductList({products,...props}){return <div className="grid">{products.length?products.map(p=><ProductCard key={p.id} p={p} {...props}/>):<p>No products match your filters.</p>}</div>}
